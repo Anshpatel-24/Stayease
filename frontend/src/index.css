@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Mobile: 1 Column */
+.booking_layout {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+/* Tablet: 2 Columns */
+@media (min-width: 500px) {
+  .booking_layout {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* Laptop: 1 Columns */
+@media (min-width: 768px) {
+  .booking_layout {
+    grid-template-columns: repeat(1, minmax(0, 1fr));
+  }
+}

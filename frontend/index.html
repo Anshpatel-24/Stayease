@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/F_image.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="StayEase - MERN Application with Vite" />
+    <title>StayEase - Vite MERN App</title>
+
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link
+      href="https://unpkg.com/animate.css@4.1.1/animate.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/index.css" />
+  </head>
+  <body class="bg-linear-to-br from-blue-50 to-white font-sans min-h-screen">
+    <div id="root">
+      <div
+        id="loader-container"
+        class="fixed inset-0 flex flex-col items-center justify-center bg-blue-100 z-50 transition-opacity duration-500"
+      >
+        <!-- Outer Ring -->
+        <div class="relative size-20">
+          <div
+            class="absolute inset-0 rounded-full border-4 border-t-blue-500 border-r-transparent border-b-blue-500 border-l-transparent animate-spin"
+          ></div>
+
+          <!-- Inner Pulse -->
+          <!-- <div
+            class="absolute inset-3 rounded-full bg-blue-400 opacity-75 animate-ping"
+          ></div> -->
+          <img src="/F_image.png" class="size-14 absolute inset-3 rounded-full bg-blue-400 opacity-75 animate-ping" />
+
+          <!-- Center Dot -->
+          <div
+            class="absolute inset-4 rounded-full bg-blue-100 shadow-[0_0_15px_rgba(255,255,255,0.8)] shadow-blue-100"
+          >
+            <img src="/F_image.png" class="size-12" />
+          </div>
+        </div>
+
+        <p
+          class="mt-8 text-blue-600 font-medium tracking-widest uppercase animate-pulse"
+        >
+          Loading...
+        </p>
+      </div>
+    </div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
